@@ -1,0 +1,60 @@
+#pyl{
+    background-color: aqua;
+}
+#mly{
+    background-color: grey;
+}
+#nly{
+    background-color: aqua;
+}
+img{
+    float: right;
+}
+.pg{
+    background-color:skyblue;
+    text-align: right;
+    text-decoration: double;
+    font-size: larger;
+    font-size: 20px;
+    margin: 25px;
+    padding: 25px;
+    
+    
+}
+#mmt{
+      background-color: blue;
+      font-style: italic;
+      font-weight: bold;
+      text-decoration: underline;
+      font-size: ;
+
+
+}
+#wwt{
+    background-color: darkgray;
+    font-style: italic;
+    font-weight: bolder;
+    font-size: 20px;
+    text-align: left;
+    justify-content: left;
+
+}
+form{
+    border-style: inset;
+    border-width: 5px;
+    border-left-color: silver;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    padding: 5px;
+}
+label{
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+}
+table{
+    font-size: 20px;
+    margin: 50px;
+    padding: ;
+}
